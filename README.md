@@ -48,7 +48,7 @@ Gestão financeira para **finanças pessoais e empresas**: contas e cartões, fl
 
 - **Destaques técnicos:** modelagem relacional com Prisma e PostgreSQL (migrações versionadas), Server Actions, autenticação e permissões por papel, testes com Vitest e CI no GitHub Actions.
 - **Tech Stack:** Next.js 16, React 19, TypeScript, Tailwind CSS 4, Prisma, PostgreSQL.
-- 🔗 [Acessar aplicação online](https://fintrack-moroni-dev.vercel.app/)
+- 🔗 [Acessar aplicação online](https://fintrack-three-lovat.vercel.app/)
 
 ### 💻 [Solid Solutions](https://github.com/moronioliveira/solidSolutions)
 
