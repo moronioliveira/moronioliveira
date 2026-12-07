@@ -30,13 +30,13 @@ Aqui você pode acompanhar meus commits sendo devorados pelo Pacman em tempo rea
 | Categoria | Tecnologias |
 | :--- | :--- |
 | **Linguagens** | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) |
-| **Front-end** | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![Material UI](https://img.shields.io/badge/Material_UI-007FFF?style=flat-square&logo=mui&logoColor=white) |
+| **Front-end** | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) |
 | **Back-end** | ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white) ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white) |
 | **Bancos de Dados** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) |
 | **ORM & Persistência** | ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white) ![Spring Data JPA](https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=flat-square&logo=spring&logoColor=white) |
 | **Autenticação & Serviços** | ![Neon](https://img.shields.io/badge/Neon-00E599?style=flat-square&logo=neon&logoColor=black) ![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white) |
 | **Testes & Qualidade** | ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white) ![Testing Library](https://img.shields.io/badge/Testing_Library-E33332?style=flat-square&logo=testinglibrary&logoColor=white) ![ESLint](https://img.shields.io/badge/ESLint-4B32C3?style=flat-square&logo=eslint&logoColor=white) |
-| **Ferramentas** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) ![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black) |
+| **Ferramentas** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) |
 
 ---
 
@@ -44,12 +44,11 @@ Aqui você pode acompanhar meus commits sendo devorados pelo Pacman em tempo rea
 
 ### 💰 [FinTrack](https://github.com/moronioliveira/fintrack)
 
-Aplicação de gestão financeira pessoal que centraliza receitas, despesas e compromissos em um dashboard para facilitar o acompanhamento e o planejamento financeiro.
+Gestão financeira para **finanças pessoais e empresas**: contas e cartões, fluxo de caixa, contas a pagar e receber, recorrências, orçamentos, metas, clientes/fornecedores e relatórios, com vários espaços de trabalho e equipe com permissões.
 
-- **Funcionalidades:** Dashboard com saldo, receitas, despesas e fluxo de caixa; cadastro, edição, exclusão, busca e filtros de transações; categorias personalizáveis; contas recorrentes; metas financeiras; orçamentos mensais por categoria.
-- **Destaques técnicos:** Modelagem de domínio com TypeScript, gerenciamento de estado compartilhado com Context API, autenticação baseada em sessão e persistência de dados por usuário.
-- **Tech Stack:** Next.js 16, React 19, TypeScript, Tailwind CSS 4, PostgreSQL, Prisma e Lucide React.
-- 🔗 [Acessar aplicação online](https://fintrack-three-lovat.vercel.app/)
+- **Destaques técnicos:** modelagem relacional com Prisma e PostgreSQL (migrações versionadas), Server Actions, autenticação e permissões por papel, testes com Vitest e CI no GitHub Actions.
+- **Tech Stack:** Next.js 16, React 19, TypeScript, Tailwind CSS 4, Prisma, PostgreSQL.
+- 🔗 [Acessar aplicação online](https://fintrack-moroni-dev.vercel.app/)
 
 ### 💻 [Solid Solutions](https://github.com/moronioliveira/solidSolutions)
 
@@ -71,19 +70,19 @@ Aplicação web para organizar o planejamento de reuniões dominicais por ala e 
 - **Tech Stack:** Next.js 16, React 19, TypeScript, Neon PostgreSQL e Neon Auth.
 - 🔗 [Acessar aplicação online](https://atanext.vercel.app/)
 
-### ⚙️ [Task Scheduler BFF](https://github.com/moronioliveira/bff-agendador-tarefas)
+### ⚙️ [Agendador de Tarefas: microsserviços em Java](https://github.com/moronioliveira/bff-agendador-tarefas)
 
-Sistema back-end com arquitetura distribuída em microsserviços e camada BFF (Backend For Frontend), desenvolvido para centralizar o acesso a serviços de usuários, agendamento de tarefas e notificações.
+Ecossistema de microsserviços com Java 21 e Spring Boot: [`usuario`](https://github.com/moronioliveira/usuario) (cadastro, login e JWT), [`agendador-tarefas`](https://github.com/moronioliveira/agendador-tarefas) (CRUD de tarefas) e [`notificacao`](https://github.com/moronioliveira/notificacao) (e-mail de lembrete). O README do BFF traz o diagrama da arquitetura e o fluxo de uma requisição.
 
-- **Serviços:** Gerenciamento de usuários e autenticação, criação e controle de tarefas agendadas e disparo automatizado de notificações.
-- **Destaques técnicos:** Autenticação stateless com Spring Security e JWT, tratamento global de exceções, arquitetura em camadas, integração com bancos SQL e NoSQL e documentação interativa da API.
-- **Tech Stack:** Java 21, Spring Boot, Spring Security, Spring Data JPA, Hibernate, PostgreSQL, MongoDB, Swagger/OpenAPI e Lombok.
+- **Destaques técnicos:** autenticação stateless com Spring Security e JWT, comunicação entre serviços com OpenFeign, persistência poliglota (PostgreSQL + MongoDB), arquitetura em camadas com DTOs e CI com GitHub Actions.
+- **Tech Stack:** Java 21, Spring Boot, Spring Security, Spring Data JPA, Spring Data MongoDB, OpenFeign, PostgreSQL, MongoDB, Thymeleaf, Lombok.
 
----
+### 📊 [Painel Solid](https://github.com/moronioliveira/painel-solid)
 
-## 📈 Estatísticas e Performance
+Painel de clientes de Google Ads: visão geral de todos os clientes, alertas automáticos e relatório mensal com link de leitura.
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=moronioliveira&theme=radical)
+- **Tech Stack:** Next.js 16, React 19, TypeScript, Drizzle ORM, PostgreSQL, Vitest.
+- 🔗 [Acessar aplicação online](https://painel-solid.vercel.app/)
 
 ---
 
